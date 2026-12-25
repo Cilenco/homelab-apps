@@ -1,0 +1,24 @@
+[Unit]
+Description=Outline Redis
+
+[Service]
+ExecStartPre=sh hooks/outline.cache.bootstrap
+
+[Container]
+Image=docker.io/redis
+
+ContainerName=outline-redis
+Pod=outline.pod
+
+#User=999:999
+#NoNewPrivileges=true
+#DropCapability=all
+#ReadOnly=true
+
+HealthCmd="redis-cli ping | grep PONG"
+HealthStartPeriod=1m20s
+HealthInterval=30s
+HealthTimeout=30s
+HealthRetries=3
+
+Volume=${VOLUMES_DIR}/cache/data:/data

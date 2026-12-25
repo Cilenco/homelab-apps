@@ -1,0 +1,27 @@
+[Unit]
+Description=Roborock API server
+
+[Service]
+ExecStartPre=sh homeassistant/hass-roborock.bootstrap
+
+[Container]
+Image=ghcr.io/python-roborock/local_roborock_server:latest@sha256:3441a7cbde8119388d49392aac5e8c21523b25f71e226fbaf637a505d1ac8b6e
+
+ContainerName=hass-roborock
+Pod=hass.pod
+
+User=65534:65534
+NoNewPrivileges=true
+DropCapability=all
+ReadOnly=true
+
+UserNS=keep-id:uid=65534,gid=65534
+
+HealthCmd="curl -skf http://127.0.0.1:5555/admin"
+HealthStartPeriod=1m20s
+HealthInterval=30s
+HealthTimeout=30s
+HealthRetries=3
+
+Volume=${VOLUMES_DIR}/hass/roborock/data:/data
+Volume=${VOLUMES_DIR}/hass/roborock/config.toml:/app/config.toml:ro

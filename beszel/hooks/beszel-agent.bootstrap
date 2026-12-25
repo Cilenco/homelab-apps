@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+umask 077
+
+mkdir -p $VOLUMES_DIR/beszel/agent
+
+# Enable the podman user socket
+systemctl --user enable --now podman.socket

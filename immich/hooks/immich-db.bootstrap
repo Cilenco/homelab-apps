@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+umask 077
+
+mkdir -p $VOLUMES_DIR/db/data
+
+printf $(openssl rand -hex 12) | podman secret create IMMICH_DB_PASSWORD - | true

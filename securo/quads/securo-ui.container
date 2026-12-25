@@ -1,0 +1,20 @@
+[Unit]
+Description=Securo Web
+
+Requires=securo-srv.service
+After=securo-srv.service
+
+[Service]
+ExecStartPre=sh securo/securo-ui.bootstrap
+
+[Container]
+# Needs to run as root for now as it binds port 80
+Image=ghcr.io/securo-finance/securo-frontend
+
+ContainerName=securo-web
+Pod=securo.pod
+
+Environment=FRONTEND_URL=https://money.${DOMAIN}
+Environment=BACKEND_URL=http://localhost:8000
+
+Volume=${VOLUMES_DIR}/securo/ui/cache:/var/cache/nginx

@@ -1,0 +1,6 @@
+id: wireguard
+
+title: WG Easy
+icon: https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/wireguard.png
+service: wireguard
+port: 80

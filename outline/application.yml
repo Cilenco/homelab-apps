@@ -1,0 +1,6 @@
+id: outline
+
+title: Outline
+icon: https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/outline.png
+service: outline
+port: 3000

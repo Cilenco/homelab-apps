@@ -1,0 +1,7 @@
+[Unit]
+Description=Securo
+
+[Pod]
+PodName=securo
+# HostName=securo
+Network=caddy

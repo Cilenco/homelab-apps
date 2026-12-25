@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+umask 077
+
+mkdir -p $VOLUMES_DIR/hass/roborock/data
+
+(envsubst < $PWD/homeassistant/roborock.toml) > $VOLUMES_DIR/hass/roborock/config.toml

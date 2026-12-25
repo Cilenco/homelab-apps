@@ -1,0 +1,6 @@
+id: adguard
+
+title: Adguard Home
+icon: https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/adguard-home.png
+service: adguard
+port: 3000

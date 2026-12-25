@@ -1,0 +1,59 @@
+[Unit]
+Description=Outline Wiki
+
+Requires=outline-db.service outline-cache.service
+After=outline-db.service outline-cache.service
+
+[Service]
+ExecStartPre=sh hooks/outline.app.bootstrap
+
+[Container]
+Image=docker.io/outlinewiki/outline
+
+ContainerName=outline-app
+Pod=outline.pod
+
+#User=999:999
+#NoNewPrivileges=true
+#DropCapability=all
+#ReadOnly=true
+
+Environment=NODE_ENV=production
+
+Environment=FILE_STORAGE=local
+Environment=PGSSLMODE=disable
+
+Environment=URL=https://outline.${DOMAIN}
+Environment=REDIS_URL=redis://localhost:6379
+
+Environment=FILE_STORAGE_LOCAL_ROOT_DIR=/var/lib/outline/data
+Environment=FILE_STORAGE_UPLOAD_MAX_SIZE=26214400
+
+Environment=FORCE_HTTPS=false
+Environment=ENABLE_UPDATES=false
+
+Environment=WEB_CONCURRENCY=1
+
+Environment=OIDC_DISPLAY_NAME=HomeLab
+Environment=OIDC_ISSUER_URL=https://${DOMAIN}
+Environment=OIDC_SCOPES="openid offline_access profile email"
+Environment=OIDC_USERNAME_CLAIM=preferred_username
+Environment=OIDC_DISABLE_REDIRECT=false
+Environment=OIDC_CLIENT_ID=outline
+
+Environment=RATE_LIMITER_ENABLED=true
+Environment=RATE_LIMITER_DURATION_WINDOW=60
+Environment=RATE_LIMITER_REQUESTS=1000
+
+Environment=DATABASE_NAME=outline
+Environment=DATABASE_HOST=localhost
+Environment=DATABASE_USER=postgres
+Environment=DATABASE_PORT=5432
+
+Secret=OUTLINE_DB_PASSWORD,type=env,target=DATABASE_PASSWORD
+
+Secret=OUTLINE_SECRET_KEY,type=env,target=SECRET_KEY
+Secret=homelab-oidc-secret,type=env,target=OIDC_CLIENT_SECRET
+Secret=OUTLINE_UTILS_SECRET,type=env,target=UTILS_SECRET
+
+Volume=${VOLUMES_DIR}/app/data:/var/lib/outline/data

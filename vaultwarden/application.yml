@@ -1,0 +1,6 @@
+id: vaultwarden
+
+title: Vaultwarden
+icon: https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/bitwarden.png
+service: vaultwarden
+port: 8080

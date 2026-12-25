@@ -1,0 +1,9 @@
+[Unit]
+Description=Immich
+
+[Pod]
+PodName=immich
+HostName=immich
+
+UserNS=keep-id
+#:uid=65534,gid=65534

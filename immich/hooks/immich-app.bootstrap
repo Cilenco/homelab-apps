@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+umask 077
+
+mkdir -p $VOLUMES_DIR/app/backups
+mkdir -p $VOLUMES_DIR/app/encoded-video
+mkdir -p $VOLUMES_DIR/app/profile
+mkdir -p $VOLUMES_DIR/app/thumbs
+mkdir -p $VOLUMES_DIR/app/upload
+
+mkdir -p $VOLUMES_DIR/media
+
+(envsubst < $PWD/config/settings.json) > $VOLUMES_DIR/app/settings.json

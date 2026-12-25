@@ -1,0 +1,6 @@
+id: nextcloud
+
+title: Nextcloud
+icon: https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/nextcloud.png
+service: nextcloud
+port: 80

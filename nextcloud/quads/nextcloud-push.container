@@ -1,0 +1,26 @@
+[Unit]
+Description=Nextcloud Notify Push
+
+Requires=nextcloud-app.service
+After=nextcloud-app.service
+
+[Service]
+ExecStartPre=sh nextcloud/nextcloud-push.bootstrap
+
+[Container]
+Image=ghcr.io/nextcloud/notify_push
+
+ContainerName=nextcloud-push
+Pod=nextcloud.pod
+
+User=65534:65534
+NoNewPrivileges=true
+DropCapability=all
+ReadOnly=true
+
+UserNS=keep-id:uid=65534,gid=65534
+
+Environment=NEXTCLOUD_URL=http://localhost
+Environment=REDIS_URL=redis://localhost
+
+Environment=DATABASE_URL=postgres://postgres:postgres@localhost/nextcloud

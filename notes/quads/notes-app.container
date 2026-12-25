@@ -1,0 +1,31 @@
+[Unit]
+Description=Anchor Notes
+
+[Service]
+ExecStartPre=sh hooks/notes-app.bootstrap
+
+[Container]
+Image=ghcr.io/zhfahim/anchor
+
+ContainerName=notes
+
+#User=65534:65534
+#NoNewPrivileges=true
+#DropCapability=all
+#ReadOnly=true
+
+UserNS=keep-id:uid=65534,gid=65534
+
+Environment=APP_URL=https://notes.${DOMAIN}
+
+Environment=USER_SIGNUP=disabled
+Environment=DISABLE_INTERNAL_AUTH=true
+
+Environment=OIDC_ENABLED=true
+Environment=OIDC_PROVIDER_NAME=HomeLab
+Environment=OIDC_ISSUER_URL=https://${DOMAIN}
+Environment=OIDC_CLIENT_ID=notes
+
+Secret=homelab-oidc-secret,type=env,target=OIDC_CLIENT_SECRET
+
+Volume=${VOLUMES_DIR}:/data

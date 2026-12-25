@@ -1,0 +1,7 @@
+[Unit]
+Description=Oxicloud
+
+[Pod]
+PodName=oxicloud
+# HostName=oxicloud
+Network=caddy

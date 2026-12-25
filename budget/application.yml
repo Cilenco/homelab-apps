@@ -1,0 +1,6 @@
+id: budget
+
+title: Actual Budget
+icon: https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/actual-budget.png
+service: budget
+port: 5006

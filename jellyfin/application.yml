@@ -1,0 +1,6 @@
+id: jellyfin
+
+title: Jellyfin
+icon: https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/jellyfin.png
+service: jellyfin
+port: 8096
