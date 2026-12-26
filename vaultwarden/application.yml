@@ -1,6 +1,22 @@
 id: vaultwarden
 
 title: Vaultwarden
-icon: https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/bitwarden.png
 service: vaultwarden
 port: 8080
+
+description: >-
+  A password manager for the whole family. Vaultwarden works with all Bitwarden apps and browser
+  extensions, and keeps the encrypted passwords on your own server.
+
+version: '1.37.3'
+category: Security
+
+# icon: https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/bitwarden.png
+icon: https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/d5c7fc78a36878cd629e8b754f5c7161d74242f2/vaultwarden/icon.svg
+
+screenshots:
+  - https://github.com/getumbrel/umbrel-apps-gallery/blob/master/vaultwarden/1.webp
+  - https://github.com/getumbrel/umbrel-apps-gallery/blob/master/vaultwarden/2.webp
+  - https://github.com/getumbrel/umbrel-apps-gallery/blob/master/vaultwarden/5.webp
+
+repository: https://github.com/dani-garcia/vaultwarden

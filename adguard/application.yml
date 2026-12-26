@@ -1,6 +1,22 @@
 id: adguard
 
 title: Adguard Home
-icon: https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/adguard-home.png
 service: adguard
 port: 3000
+
+description: >-
+  Blocks ads and trackers for all devices in your network. AdGuard Home is a DNS server: devices
+  which use it cannot reach known advertising and tracking domains, without installing anything on
+  them.
+
+category: Network
+version: 'v0.107.79'
+
+icon: https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/adguard-home/icon.svg
+
+screenshots:
+  - https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/adguard-home/1.webp
+  - https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/adguard-home/2.webp
+  - https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/adguard-home/4.webp
+
+repository: https://github.com/AdguardTeam/AdGuardHome

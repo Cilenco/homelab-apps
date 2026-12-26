@@ -1,6 +1,21 @@
 id: wireguard
 
 title: WG Easy
-icon: https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/wireguard.png
 service: wireguard
 port: 80
+
+description: >-
+  Reach your home network from everywhere through a WireGuard VPN. Add your phone or laptop in the
+  browser and scan the QR code to connect.
+
+version: 'v15.4.0'
+category: Network
+
+icon: https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/d5c7fc78a36878cd629e8b754f5c7161d74242f2/wireguard/icon.svg
+
+screenshots:
+  - https://github.com/getumbrel/umbrel-apps-gallery/blob/master/wireguard/1.webp
+  - https://github.com/getumbrel/umbrel-apps-gallery/blob/master/wireguard/3.webp
+  - https://github.com/getumbrel/umbrel-apps-gallery/blob/master/wireguard/5.webp
+
+repository: https://github.com/wg-easy/wg-easy

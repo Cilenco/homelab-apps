@@ -1,6 +1,21 @@
 id: immich
 
 title: Immich
-icon: https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/immich.png
 service: immich
 port: 2283
+
+description: >-
+  Your photos and videos on your own server. Backs up the pictures of your phone automatically, and
+  finds them again by person, place or what is in them.
+
+category: Photos & Videos
+version: '3.2.4'
+
+icon: https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/d5c7fc78a36878cd629e8b754f5c7161d74242f2/immich/icon.svg
+
+screenshots:
+  - https://github.com/getumbrel/umbrel-apps-gallery/blob/master/immich/1.webp
+  - https://github.com/getumbrel/umbrel-apps-gallery/blob/master/immich/2.webp
+  - https://github.com/getumbrel/umbrel-apps-gallery/blob/master/immich/5.webp
+
+repository: https://github.com/immich-app/immich

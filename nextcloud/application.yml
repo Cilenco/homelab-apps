@@ -1,6 +1,21 @@
 id: nextcloud
 
 title: Nextcloud
-icon: https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/nextcloud.png
 service: nextcloud
 port: 80
+
+description: >-
+  Files, calendars and contacts in your own cloud. Sync them between your devices, share them with
+  others and edit documents together in the browser.
+
+version: '35.0.4'
+category: Files
+
+icon: https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/d5c7fc78a36878cd629e8b754f5c7161d74242f2/nextcloud/icon.svg
+
+screenshots:
+  - https://github.com/getumbrel/umbrel-apps-gallery/blob/master/nextcloud/1.webp
+  - https://github.com/getumbrel/umbrel-apps-gallery/blob/master/nextcloud/2.webp
+  - https://github.com/getumbrel/umbrel-apps-gallery/blob/master/nextcloud/5.webp
+
+repository: https://github.com/nextcloud/server

@@ -1,6 +1,21 @@
 id: jellyfin
 
 title: Jellyfin
-icon: https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/jellyfin.png
 service: jellyfin
 port: 8096
+
+description: >-
+  Streams your movies, series and music to your TV, phone and browser. Jellyfin collects covers and
+  descriptions, and converts videos for devices which cannot play the original.
+
+category: Media
+version: '12.1'
+
+icon: https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/d5c7fc78a36878cd629e8b754f5c7161d74242f2/jellyfin/icon.svg
+
+screenshots:
+  - https://github.com/getumbrel/umbrel-apps-gallery/blob/master/jellyfin/1.webp
+  - https://github.com/getumbrel/umbrel-apps-gallery/blob/master/jellyfin/2.webp
+  - https://github.com/getumbrel/umbrel-apps-gallery/blob/master/jellyfin/3.webp
+
+repository: https://github.com/jellyfin/jellyfin

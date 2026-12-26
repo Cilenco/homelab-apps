@@ -1,6 +1,21 @@
 id: budget
 
 title: Actual Budget
-icon: https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/actual-budget.png
 service: budget
 port: 5006
+
+description: >-
+  A fast and private app for your personal finances. Plan your money with envelope budgeting, import
+  transactions from your bank and sync everything between your devices.
+
+category: Finance
+version: '26.12.0'
+
+icon: https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/actual/icon.svg
+
+screenshots:
+  - https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/actual/1.webp
+  - https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/actual/2.webp
+  - https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/actual/4.webp
+
+repository: https://github.com/actualbudget/actual
