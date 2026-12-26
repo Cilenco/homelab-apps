@@ -9,7 +9,6 @@ Image=docker.io/jellyfin/jellyfin:latest@sha256:78d3ea1207d1322471fcac39a614f004
 
 HostName=Jellyfin
 ContainerName=jellyfin
-# Network=caddy
 
 User=65534:65534
 NoNewPrivileges=true
@@ -18,7 +17,7 @@ ReadOnly=true
 
 UserNS=keep-id:uid=65534,gid=65534
 
-Volume=${VOLUMES_DIR}/cache:/cache
-Volume=${VOLUMES_DIR}/config:/config
+Volume=jellyfin-cache.volume:/cache
+Volume=jellyfin-config.volume:/config
 
-# Volume=${MEDIA_DIR}:/media:ro
+Volume=jellyfin-media.volume:/media:ro

@@ -1,5 +1,2 @@
 #!/usr/bin/env bash
 umask 077
-
-mkdir -p $VOLUMES_DIR/cache
-mkdir -p $VOLUMES_DIR/config
