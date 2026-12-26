@@ -11,11 +11,11 @@ description: >-
 version: 'v15.4.0'
 category: Network
 
-icon: https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/d5c7fc78a36878cd629e8b754f5c7161d74242f2/wireguard/icon.svg
+icon: https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/wireguard/icon.svg
 
 screenshots:
-  - https://github.com/getumbrel/umbrel-apps-gallery/blob/master/wireguard/1.webp
-  - https://github.com/getumbrel/umbrel-apps-gallery/blob/master/wireguard/3.webp
-  - https://github.com/getumbrel/umbrel-apps-gallery/blob/master/wireguard/5.webp
+  - https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/wireguard/1.webp
+  - https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/wireguard/3.webp
+  - https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/wireguard/5.webp
 
 repository: https://github.com/wg-easy/wg-easy

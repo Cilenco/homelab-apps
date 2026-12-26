@@ -12,11 +12,11 @@ version: '1.37.3'
 category: Security
 
 # icon: https://cdn.jsdelivr.net/gh/selfhst/icons@main/png/bitwarden.png
-icon: https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/d5c7fc78a36878cd629e8b754f5c7161d74242f2/vaultwarden/icon.svg
+icon: https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/vaultwarden/icon.svg
 
 screenshots:
-  - https://github.com/getumbrel/umbrel-apps-gallery/blob/master/vaultwarden/1.webp
-  - https://github.com/getumbrel/umbrel-apps-gallery/blob/master/vaultwarden/2.webp
-  - https://github.com/getumbrel/umbrel-apps-gallery/blob/master/vaultwarden/5.webp
+  - https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/vaultwarden/1.webp
+  - https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/vaultwarden/2.webp
+  - https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/vaultwarden/5.webp
 
 repository: https://github.com/dani-garcia/vaultwarden

@@ -10,11 +10,11 @@ description: >-
 category: Automation
 version: '2026.12.3'
 
-icon: https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/d5c7fc78a36878cd629e8b754f5c7161d74242f2/home-assistant/icon.svg
+icon: https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/home-assistant/icon.svg
 
 screenshots:
-  - https://github.com/getumbrel/umbrel-apps-gallery/blob/master/home-assistant/1.webp
-  - https://github.com/getumbrel/umbrel-apps-gallery/blob/master/home-assistant/2.webp
-  - https://github.com/getumbrel/umbrel-apps-gallery/blob/master/home-assistant/5.webp
+  - https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/home-assistant/1.webp
+  - https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/home-assistant/2.webp
+  - https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/home-assistant/5.webp
 
 repository: https://github.com/home-assistant/core
