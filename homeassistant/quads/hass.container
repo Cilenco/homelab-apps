@@ -1,14 +1,11 @@
 [Unit]
 Description=HomeAssistant Server
 
-[Service]
-ExecStartPre=sh homeassistant/hass-app.bootstrap
-
 [Container]
-Image=ghcr.io/home-assistant/home-assistant:latest@sha256:3e6710a7ab2a61311d9d899b719f6c3657791c63e8f4942cec4ebc42401d6b76
+Image=ghcr.io/home-assistant/home-assistant:latest
 
-ContainerName=hass-app
-Pod=hass.pod
+ContainerName=hass
+Network=host
 
 User=65534:65534
 NoNewPrivileges=true
@@ -22,8 +19,8 @@ AddCapability=CAP_NET_ADMIN,CAP_NET_RAW
 
 Environment=TZ=Europe/Berlin
 
-Volume=${VOLUMES_DIR}/hass/app/config:/config
-Volume=${VOLUMES_DIR}/hass/app/run:/run
+Volume=hass.volume:/config
 
 Volume=/etc/localtime:/etc/localtime:ro
 AddDevice=-/dev/ttyUSB0:/dev/ttyUSB0
+Volume=/run/dbus:/run/dbus:ro

@@ -1,7 +1,0 @@
-[Unit]
-Description=Home Assistant
-
-[Pod]
-PodName=hass
-# HostName=hass
-Network=host

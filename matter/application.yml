@@ -1,0 +1,20 @@
+id: matter
+
+title: Matter Server
+service: matter
+port: 5580
+
+description: >-
+  Connect your Matter devices to Home Assistant
+
+category: Automation
+version: '1.6.2'
+
+icon: https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/matter-server/icon.svg
+
+screenshots:
+  - https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/matter-server/1.webp
+  - https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/matter-server/3.webp
+  - https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/matter-server/4.webp
+
+repository: https://github.com/matter-js/matterjs-server

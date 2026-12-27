@@ -1,0 +1,15 @@
+[Unit]
+Description=BentoPDF
+
+[Container]
+Image=ghcr.io/alam00000/bentopdf-simple:latest
+
+HostName=BentoPDF
+ContainerName=bentopdf
+
+User=65534:65534
+NoNewPrivileges=true
+DropCapability=all
+ReadOnly=true
+
+UserNS=keep-id:uid=65534,gid=65534

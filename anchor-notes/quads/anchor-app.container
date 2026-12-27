@@ -1,18 +1,15 @@
 [Unit]
 Description=Anchor Notes
 
-[Service]
-ExecStartPre=sh hooks/notes-app.bootstrap
-
 [Container]
 Image=ghcr.io/zhfahim/anchor
 
-ContainerName=notes
+ContainerName=anchor
 
-#User=65534:65534
-#NoNewPrivileges=true
-#DropCapability=all
-#ReadOnly=true
+User=65534:65534
+NoNewPrivileges=true
+DropCapability=all
+ReadOnly=true
 
 UserNS=keep-id:uid=65534,gid=65534
 
