@@ -1,6 +1,9 @@
 [Unit]
 Description=Nextcloud database
 
+[Service]
+ExecStartPre=sh hooks/anchor-db.bootstrap
+
 [Container]
 Image=docker.io/postgres:alpine
 
@@ -21,6 +24,6 @@ HealthRetries=3
 Environment=POSTGRES_DB=nextcloud
 Environment=POSTGRES_USER=postgres
 
-Secret=NEXTCLOUD_DB_PASSWORD,type=env,target=POSTGRES_PASSWORD
+Secret=ANCHOR_DB_PASSWORD,type=env,target=POSTGRES_PASSWORD
 
 Volume=anchor-db.volume:/var/lib/postgresql
