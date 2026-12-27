@@ -10,11 +10,11 @@ description: >-
 category: Files
 version: '2.8.12'
 
-icon: https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/adguard-home/icon.svg
+icon: https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/bentopdf/icon.svg
 
 screenshots:
-  - https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/adguard-home/1.webp
-  - https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/adguard-home/2.webp
-  - https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/adguard-home/4.webp
+  - https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/bentopdf/1.webp
+  - https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/bentopdf/2.webp
+  - https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/bentopdf/4.webp
 
 repository: https://github.com/AdguardTeam/AdGuardHome

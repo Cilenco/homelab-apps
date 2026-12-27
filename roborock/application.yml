@@ -10,7 +10,7 @@ description: >-
 category: Automation
 version: '2026.12.3'
 
-icon: https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/home-assistant/icon.svg
+icon: https://raw.githubusercontent.com/DonSidro/LocalRock/refs/heads/master/composeApp/src/androidMain/res/mipmap-xxxhdpi/ic_launcher.png
 
 screenshots:
   - https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/home-assistant/1.webp
