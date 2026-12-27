@@ -21,8 +21,8 @@ HealthInterval=30s
 HealthTimeout=30s
 HealthRetries=3
 
-Environment=POSTGRES_DB=nextcloud
-Environment=POSTGRES_USER=postgres
+Environment=POSTGRES_DB=anchor
+Environment=POSTGRES_USER=anchor
 
 Secret=ANCHOR_DB_PASSWORD,type=env,target=POSTGRES_PASSWORD
 
