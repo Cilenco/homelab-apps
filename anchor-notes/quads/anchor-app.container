@@ -1,6 +1,9 @@
 [Unit]
 Description=Anchor Notes
 
+Requires=anchor-db.service
+After=anchor-db.service
+
 [Container]
 Image=ghcr.io/zhfahim/anchor:latest
 
