@@ -19,7 +19,7 @@ AddCapability=CAP_NET_ADMIN,CAP_NET_RAW
 
 Environment=TZ=Europe/Berlin
 
-Volume=hass.volume:/config
+Volume=hass-config.volume:/config
 
 Volume=/etc/localtime:/etc/localtime:ro
 AddDevice=-/dev/ttyUSB0:/dev/ttyUSB0

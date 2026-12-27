@@ -2,4 +2,4 @@
 Description=Config volume
 
 [Volume]
-VolumeName=homeassistant-config
+VolumeName=hass-config
