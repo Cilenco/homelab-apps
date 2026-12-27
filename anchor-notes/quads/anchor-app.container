@@ -25,8 +25,7 @@ Environment=PG_DATABASE=anchor
 Environment=PG_USER=anchor
 Environment=PG_PORT=5432
 
-Secret=NEXTCLOUD_DB_PASSWORD,type=env,target=POSTGRES_PASSWORD
-
+Secret=ANCHOR_DB_PASSWORD,type=env,target=POSTGRES_PASSWORD
 
 Environment=OIDC_ENABLED=true
 Environment=OIDC_PROVIDER_NAME=HomeLab
