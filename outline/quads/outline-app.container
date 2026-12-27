@@ -56,4 +56,4 @@ Secret=OUTLINE_SECRET_KEY,type=env,target=SECRET_KEY
 Secret=homelab-oidc-secret,type=env,target=OIDC_CLIENT_SECRET
 Secret=OUTLINE_UTILS_SECRET,type=env,target=UTILS_SECRET
 
-Volume=${VOLUMES_DIR}/app/data:/var/lib/outline/data
+Volume=outline-app.volume:/var/lib/outline/data

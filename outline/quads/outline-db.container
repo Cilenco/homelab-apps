@@ -26,4 +26,4 @@ Environment=POSTGRES_USER=postgres
 
 Secret=OUTLINE_DB_PASSWORD,type=env,target=POSTGRES_PASSWORD
 
-Volume=${VOLUMES_DIR}/db/data:/var/lib/postgresql/19
+Volume=outline-db.volume:/var/lib/postgresql/19

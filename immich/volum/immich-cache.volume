@@ -1,0 +1,5 @@
+[Unit]
+Description=Cache Volume
+
+[Volume]
+VolumeName=immich-cache

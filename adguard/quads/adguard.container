@@ -26,5 +26,5 @@ PublishPort=127.0.0.1:53:5300/udp
 #PublishPort=${IP_ADDRESS}:53:5300/tcp
 #PublishPort=${IP_ADDRESS}:53:5300/udp
 
-Volume=${VOLUMES_DIR}/conf:/opt/adguardhome/conf
-Volume=${VOLUMES_DIR}/work:/opt/adguardhome/work
+Volume=adguard-conf.volume:/opt/adguardhome/conf
+Volume=adguard-work.volume:/opt/adguardhome/work

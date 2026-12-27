@@ -30,6 +30,6 @@ Environment=POSTGRES_USER=postgres
 Environment=POSTGRES_INITDB_ARGS="--data-checksums"
 Secret=IMMICH_DB_PASSWORD,type=env,target=POSTGRES_PASSWORD
 
-Volume=${VOLUMES_DIR}/db/data:/var/lib/postgresql/data
+Volume=immich-db.volume:/var/lib/postgresql/data
 
 Tmpfs=/etc/postgresql

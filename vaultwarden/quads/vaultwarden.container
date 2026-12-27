@@ -1,9 +1,6 @@
 [Unit]
 Description=Vaultwarden server
 
-[Service]
-ExecStartPre=sh hooks/vaultwarden.bootstrap
-
 [Container]
 Image=docker.io/vaultwarden/server:latest-alpine@sha256:9a905c5cf5df61bb827da3805e160170741c0b53b0c63bb07e1afd3d2e21b1c8
 
@@ -41,4 +38,4 @@ Environment=SSO_SCOPES="openid offline_access profile email"
 
 Secret=homelab-oidc-secret,type=env,target=SSO_CLIENT_SECRET
 
-Volume=${VOLUMES_DIR}/data:/data
+Volume=vaultwarden-data.volume:/data

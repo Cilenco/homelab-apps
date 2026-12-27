@@ -1,9 +1,6 @@
 [Unit]
 Description=Immich ML server
 
-[Service]
-ExecStartPre=sh hooks/immich-ml.bootstrap
-
 [Container]
 Image=ghcr.io/immich-app/immich-machine-learning:release-openvino@sha256:7dd945dcea8f5feb3eb4a21af9c92f2957e991a950372e3ea1c846371dab0406
 
@@ -17,5 +14,5 @@ ReadOnly=true
 
 Environment=MACHINE_LEARNING_MODEL_REVISION=v2
 
-Volume=${VOLUMES_DIR}/ml/cache:/cache
+Volume=immich-ml.volume:/cache
 AddDevice=/dev/dri:/dev/dri

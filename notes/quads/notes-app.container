@@ -16,7 +16,7 @@ ContainerName=notes
 
 UserNS=keep-id:uid=65534,gid=65534
 
-Environment=APP_URL=https://notes.${DOMAIN}
+Environment=APP_URL=https://${SUBDOMAIN}.${DOMAIN}
 
 Environment=USER_SIGNUP=disabled
 Environment=DISABLE_INTERNAL_AUTH=true
@@ -28,4 +28,4 @@ Environment=OIDC_CLIENT_ID=notes
 
 Secret=homelab-oidc-secret,type=env,target=OIDC_CLIENT_SECRET
 
-Volume=${VOLUMES_DIR}:/data
+Volume=anchor-data.volume:/data
