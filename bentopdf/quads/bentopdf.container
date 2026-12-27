@@ -15,3 +15,4 @@ ReadOnly=true
 UserNS=keep-id:uid=65534,gid=65534
 
 Tmpfs=/var/cache/nginx:U
+Tmpfs=/etc/nginx/tmp:U
