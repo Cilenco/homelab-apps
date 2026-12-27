@@ -2,7 +2,7 @@
 Description=Anchor Notes
 
 [Container]
-Image=ghcr.io/zhfahim/anchor
+Image=ghcr.io/zhfahim/anchor:latest
 
 ContainerName=anchor
 
@@ -13,7 +13,7 @@ ReadOnly=true
 
 UserNS=keep-id:uid=65534,gid=65534
 
-Environment=APP_URL=https://${SUBDOMAIN}.${DOMAIN}
+Environment=APP_URL=https://anchor.${DOMAIN}
 
 Environment=USER_SIGNUP=disabled
 Environment=DISABLE_INTERNAL_AUTH=true
