@@ -4,19 +4,26 @@ Description=Anchor Notes
 [Container]
 Image=ghcr.io/zhfahim/anchor:latest
 
-ContainerName=anchor
+ContainerName=anchor-app
+Pod=anchor.pod
 
 User=65534:65534
 NoNewPrivileges=true
 DropCapability=all
 ReadOnly=true
 
-UserNS=keep-id:uid=65534,gid=65534
-
 Environment=APP_URL=https://anchor.${DOMAIN}
 
 Environment=USER_SIGNUP=disabled
 Environment=DISABLE_INTERNAL_AUTH=true
+
+Environment=PG_HOST=localhost
+Environment=PG_DATABASE=anchor
+Environment=PG_USER=anchor
+Environment=PG_PORT=5432
+
+Secret=NEXTCLOUD_DB_PASSWORD,type=env,target=POSTGRES_PASSWORD
+
 
 Environment=OIDC_ENABLED=true
 Environment=OIDC_PROVIDER_NAME=HomeLab

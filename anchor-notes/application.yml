@@ -5,12 +5,12 @@ service: anchor
 port: 8123
 
 description: >-
-  Control your Roborock vacuum cleaner from a local server
+  Note taking app
 
-category: Automation
+category: Files
 version: '2026.12.3'
 
-icon: https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/home-assistant/icon.svg
+icon: https://raw.githubusercontent.com/ZhFahim/anchor/refs/heads/main/mobile/android/app/src/main/res/mipmap-xxxhdpi/launcher_icon.png
 
 screenshots:
   - https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/home-assistant/1.webp
