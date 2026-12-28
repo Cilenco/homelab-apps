@@ -9,9 +9,18 @@ dns:
 
 filtering:
   safe_search:
-    enabled: false
+      enabled: false
+      bing: false
+      duckduckgo: false
+      ecosia: false
+      google: false
+      pixabay: false
+      yandex: false
+      youtube: false
   rewrites:
     - domain: "${DOMAIN}"
       answer: "${IP_ADDRESS}"
+      enabled: true
     - domain: "*.${DOMAIN}"
       answer: "${IP_ADDRESS}"
+      enabled: true
