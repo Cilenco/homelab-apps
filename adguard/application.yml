@@ -12,7 +12,7 @@ description: >-
 category: Network
 version: 'v0.107.79'
 
-icon: https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/adguard-home/icon.svg
+icon: https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/adguard-home/icon.png
 
 screenshots:
   - https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/adguard-home/1.webp
