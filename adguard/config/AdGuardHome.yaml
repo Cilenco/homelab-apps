@@ -6,12 +6,12 @@ dns:
   use_private_ptr_resolvers: false
   upstream_dns:
     - 9.9.9.9
-#  rewrites:
-#    - domain: "${DOMAIN}"
-#      answer: "${IP_ADDRESS}"
-#    - domain: "*.${DOMAIN}"
-#      answer: "${IP_ADDRESS}"
 
 filtering:
   safe_search:
     enabled: false
+  rewrites:
+    - domain: "${DOMAIN}"
+      answer: "${IP_ADDRESS}"
+    - domain: "*.${DOMAIN}"
+      answer: "${IP_ADDRESS}"
