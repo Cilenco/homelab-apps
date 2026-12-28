@@ -1,5 +1,8 @@
 [Unit]
 Description=Config volume
 
+[Service]
+ExecStartPost=sh hooks/adguard-conf.bootstrap
+
 [Volume]
 VolumeName=adguard-conf

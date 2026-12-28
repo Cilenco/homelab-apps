@@ -1,4 +1,0 @@
-#!/bin/bash
-umask 077
-
-(envsubst < $PWD/config/AdGuardHome.yaml) > $VOLUMES_DIR/conf/AdGuardHome.yaml
