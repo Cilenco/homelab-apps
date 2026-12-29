@@ -14,9 +14,9 @@ ContainerName=immich-app
 Pod=immich.pod
 
 #User=65534:65534
-NoNewPrivileges=true
-DropCapability=all
-ReadOnly=true
+#NoNewPrivileges=true
+#DropCapability=all
+#ReadOnly=true
 
 Environment=IMMICH_ENV=production
 Environment=TZ=Europe/Berlin
@@ -34,7 +34,6 @@ Environment=IMMICH_CONFIG_SERVER_EXTERNAL_DOMAIN=https://${SUBDOMAIN}.${DOMAIN}
 
 Environment=IMMICH_CONFIG_OAUTH_ISSUER_URL=https://${DOMAIN}/.well-known/openid-configuration
 
-Secret=homelab-oidc-secret,type=env,target=IMMICH_CONFIG_OAUTH_CLIENT_SECRET
 Secret=homelab-oidc-secret,type=env,target=IMMICH_CONFIG_OAUTH_CLIENT_SECRET
 
 Secret=IMMICH_DB_PASSWORD,type=env,target=DB_PASSWORD

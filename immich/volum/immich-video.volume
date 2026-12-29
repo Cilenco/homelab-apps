@@ -1,5 +1,5 @@
 [Unit]
-Description=Backup Volume
+Description=Video Volume
 
 [Volume]
-VolumeName=immich-backup
+VolumeName=immich-video
