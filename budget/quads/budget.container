@@ -25,6 +25,6 @@ Environment=ACTUAL_OPENID_CLIENT_ID=budget
 Environment=ACTUAL_OPENID_DISCOVERY_URL=https://${DOMAIN}/.well-known/openid-configuration
 Environment=ACTUAL_OPENID_SERVER_HOSTNAME=https://${SUBDOMAIN}.${DOMAIN}
 
-Secret=homelab-oidc-secret,type=env,target=ACTUAL_OPENID_CLIENT_ID
+Secret=homelab-oidc-secret,type=env,target=ACTUAL_OPENID_CLIENT_SECRET
 
 Volume=budget-data.volume:/data
