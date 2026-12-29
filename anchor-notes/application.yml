@@ -26,3 +26,4 @@ auth:
   pkce: required
   redirect_uris:
     - '/api/auth/oidc/callback'
+    - 'anchor://oidc/callback'
