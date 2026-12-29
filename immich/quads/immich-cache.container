@@ -2,15 +2,15 @@
 Description=Immich Redis
 
 [Container]
-Image=docker.io/redis:alpine@sha256:3811787313eba226a2ef38658c6ccb91cd5e110edc89c37767de373120a0e5a0
+Image=docker.io/valkey/valkey:9@sha256:1789cb9924bde095461d6d1f4543deefa5929aaff7808a86f4b8f0f275a60b91
 
 ContainerName=immich-cache
 Pod=immich.pod
 
 #User=65534:65534
-NoNewPrivileges=true
-DropCapability=all
-ReadOnly=true
+#NoNewPrivileges=true
+#DropCapability=all
+#ReadOnly=true
 
 HealthCmd="redis-cli ping | grep PONG"
 HealthStartPeriod=1m20s

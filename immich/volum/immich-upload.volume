@@ -1,0 +1,5 @@
+[Unit]
+Description=Upload Volume
+
+[Volume]
+VolumeName=immich-upload

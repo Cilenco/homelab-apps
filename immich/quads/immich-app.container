@@ -8,7 +8,7 @@ After=immich-db.service immich-cache.service immich-ml.service
 ExecStartPre=sh hooks/immich-app.bootstrap
 
 [Container]
-Image=ghcr.io/immich-app/immich-server:release@sha256:d317916b28090c33eb36b308464ea391f8b7df1d850fcfea227a39ec879718c2
+Image=ghcr.io/immich-app/immich-server:v4.0.1
 
 ContainerName=immich-app
 Pod=immich.pod
@@ -30,16 +30,23 @@ Environment=DB_USERNAME=postgres
 
 Environment=REDIS_HOSTNAME=localhost
 
+Environment=IMMICH_CONFIG_SERVER_EXTERNAL_DOMAIN=https://${SUBDOMAIN}.${DOMAIN}
+
+Environment=IMMICH_CONFIG_OAUTH_ISSUER_URL=https://${DOMAIN}/.well-known/openid-configuration
+
+Secret=homelab-oidc-secret,type=env,target=IMMICH_CONFIG_OAUTH_CLIENT_SECRET
+Secret=homelab-oidc-secret,type=env,target=IMMICH_CONFIG_OAUTH_CLIENT_SECRET
+
 Secret=IMMICH_DB_PASSWORD,type=env,target=DB_PASSWORD
 
-Volume=${VOLUMES_DIR}/app/settings.json:/settings.json
+Volume=../config/settings.json:/settings.json
 Volume=/etc/localtime:/etc/localtime:ro
 
-Volume=${VOLUMES_DIR}/app/backups:/data/backups
-Volume=${VOLUMES_DIR}/app/encoded-video:/data/encoded-video
-Volume=${VOLUMES_DIR}/app/profile:/data/profile
-Volume=${VOLUMES_DIR}/app/thumbs:/data/thumbs
-Volume=${VOLUMES_DIR}/app/upload:/data/upload
+Volume=immich-backup.volume:/data/backups
+Volume=immich-video.volume:/data/encoded-video
+Volume=immich-profile.volume:/data/profile
+Volume=immich-thumbs.volume:/data/thumbs
+Volume=immich-upload.volume:/data/upload
 
-Volume=${VOLUMES_DIR}/media:/data/library
+Volume=immich-media.volume:/data/library
 AddDevice=/dev/dri:/dev/dri

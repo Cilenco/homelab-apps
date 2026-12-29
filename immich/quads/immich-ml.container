@@ -2,17 +2,17 @@
 Description=Immich ML server
 
 [Container]
-Image=ghcr.io/immich-app/immich-machine-learning:release-openvino@sha256:7dd945dcea8f5feb3eb4a21af9c92f2957e991a950372e3ea1c846371dab0406
+Image=ghcr.io/immich-app/immich-machine-learning:v4.0.1-openvino
 
 ContainerName=immich-ml
 Pod=immich.pod
 
-User=65534:65534
-NoNewPrivileges=true
-DropCapability=all
-ReadOnly=true
+#User=65534:65534
+#NoNewPrivileges=true
+#DropCapability=all
+#ReadOnly=true
 
-Environment=MACHINE_LEARNING_MODEL_REVISION=v2
+#Environment=MACHINE_LEARNING_MODEL_REVISION=v2
 
 Volume=immich-ml.volume:/cache
 AddDevice=/dev/dri:/dev/dri

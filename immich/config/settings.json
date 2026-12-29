@@ -1,7 +1,4 @@
 {
-  "server": {
-    "externalDomain": "https://photos.${DOMAIN}"
-  },
   "logging": {
     "enabled": true,
     "level": "log"
@@ -12,7 +9,7 @@
     "hashVerificationEnabled": true
   },
   "passwordLogin": {
-    "enabled": true
+    "enabled": false
   },
   "machineLearning": {
     "urls": ["http://localhost:3003"]
@@ -21,13 +18,10 @@
     "enabled": true,
     "autoLaunch": true,
     "autoRegister": true,
-    "buttonText": "Login with Authelia",
-    "issuerUrl": "https://auth.${DOMAIN}/.well-known/openid-configuration",
-    "clientSecret": "",
+    "buttonText": "Login with HomeLab",
     "clientId": "immich",
     "defaultStorageQuota": null,
     "mobileOverrideEnabled": false,
-    "mobileRedirectUri": "",
     "storageLabelClaim": "preferred_username",
     "scope": "openid email profile"
   },

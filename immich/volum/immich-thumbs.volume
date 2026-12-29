@@ -1,0 +1,5 @@
+[Unit]
+Description=Thumnbs Volume
+
+[Volume]
+VolumeName=immich-thumbs

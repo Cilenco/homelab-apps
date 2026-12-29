@@ -19,3 +19,13 @@ screenshots:
   - https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/immich/5.webp
 
 repository: https://github.com/immich-app/immich
+
+auth:
+  mode: oidc
+  client_id: immich
+  scopes: [openid, profile, email]
+  pkce: required
+  redirect_uris:
+    - '/auth/login'
+    - '/user-settings'
+    - 'app.immich:///oauth-callback'
