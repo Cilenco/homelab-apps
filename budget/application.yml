@@ -19,3 +19,10 @@ screenshots:
   - https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/actual/4.webp
 
 repository: https://github.com/actualbudget/actual
+
+auth:
+  mode: oidc
+  scopes: [openid, groups, profile, email]
+  pkce: required
+  redirect_uris:
+    - /openid/callback
