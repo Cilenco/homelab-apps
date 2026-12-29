@@ -10,7 +10,7 @@ Image=ghcr.io/zhfahim/anchor:latest
 ContainerName=anchor-app
 Pod=anchor.pod
 
-#User=65534:65534
+User=1000:1000
 #NoNewPrivileges=true
 #DropCapability=all
 #ReadOnly=true
