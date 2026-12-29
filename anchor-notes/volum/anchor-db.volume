@@ -1,5 +1,0 @@
-[Unit]
-Description=Database Volume
-
-[Volume]
-VolumeName=anchor-db

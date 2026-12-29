@@ -1,3 +1,0 @@
-#!/usr/bin/env bash
-
-printf $(openssl rand -hex 12) | podman secret create ANCHOR_DB_PASSWORD - | true

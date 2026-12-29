@@ -8,7 +8,6 @@ After=anchor-db.service
 Image=ghcr.io/zhfahim/anchor:latest
 
 ContainerName=anchor-app
-#Pod=anchor.pod
 
 #User=1000:1000
 #NoNewPrivileges=true
