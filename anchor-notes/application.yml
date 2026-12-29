@@ -2,7 +2,7 @@ id: anchor
 
 title: Anchor Notes
 service: anchor
-port: 8123
+port: 3000
 
 description: >-
   Note taking app
