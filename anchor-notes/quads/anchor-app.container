@@ -1,9 +1,6 @@
 [Unit]
 Description=Anchor Notes
 
-Requires=anchor-db.service
-After=anchor-db.service
-
 [Container]
 Image=ghcr.io/zhfahim/anchor:latest
 
@@ -24,7 +21,7 @@ Secret=ANCHOR_DB_PASSWORD,type=env,target=POSTGRES_PASSWORD
 Environment=OIDC_ENABLED=true
 Environment=OIDC_PROVIDER_NAME=HomeLab
 Environment=OIDC_ISSUER_URL=https://${DOMAIN}
-Environment=OIDC_CLIENT_ID=notes
+Environment=OIDC_CLIENT_ID=anchor
 
 Secret=homelab-oidc-secret,type=env,target=OIDC_CLIENT_SECRET
 
