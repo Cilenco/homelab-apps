@@ -4,7 +4,7 @@ Description=Anchor Notes
 [Container]
 Image=ghcr.io/zhfahim/anchor:latest
 
-ContainerName=anchor-app
+ContainerName=anchor
 
 #User=1000:1000
 #NoNewPrivileges=true
