@@ -4,9 +4,6 @@ Description=Immich server
 Requires=immich-db.service immich-cache.service immich-ml.service
 After=immich-db.service immich-cache.service immich-ml.service
 
-[Service]
-ExecStartPre=sh hooks/immich-app.bootstrap
-
 [Container]
 Image=ghcr.io/immich-app/immich-server:v4.0.1
 
