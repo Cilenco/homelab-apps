@@ -10,10 +10,10 @@ Image=docker.io/postgres:alpine
 ContainerName=anchor-db
 Pod=anchor.pod
 
-User=999:999
-NoNewPrivileges=true
-DropCapability=all
-ReadOnly=true
+#User=999:999
+#NoNewPrivileges=true
+#DropCapability=all
+#ReadOnly=true
 
 HealthCmd=pg_isready
 HealthStartPeriod=1m20s

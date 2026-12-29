@@ -10,10 +10,10 @@ Image=ghcr.io/zhfahim/anchor:latest
 ContainerName=anchor-app
 Pod=anchor.pod
 
-User=65534:65534
-NoNewPrivileges=true
-DropCapability=all
-ReadOnly=true
+#User=65534:65534
+#NoNewPrivileges=true
+#DropCapability=all
+#ReadOnly=true
 
 Environment=APP_URL=https://anchor.${DOMAIN}
 
