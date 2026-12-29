@@ -8,11 +8,11 @@ HostName=budget
 ContainerName=budget
 
 #User=65534:65534
-NoNewPrivileges=true
-DropCapability=all
-ReadOnly=true
+#NoNewPrivileges=true
+#DropCapability=all
+#ReadOnly=true
 
-UserNS=keep-id
+#UserNS=keep-id
 #:uid=65534,gid=65534
 
 Environment=DEBUG=actual:config
@@ -20,6 +20,11 @@ Environment=DEBUG=actual:config
 Environment=ACTUAL_USER_CREATION_MODE=login
 Environment=ACTUAL_OPENID_ENFORCE=true
 
-Secret=homelab-oidc-secret,type=env,target=ACTUAL_OPENID_CLIENT_SECRET
+Environment=ACTUAL_OPENID_CLIENT_ID=budget
+
+Environment=ACTUAL_OPENID_DISCOVERY_URL=https://${DOMAIN}/.well-known/openid-configuration
+Environment=ACTUAL_OPENID_SERVER_HOSTNAME=https://${SUBDOMAIN}.${DOMAIN}
+
+Secret=homelab-oidc-secret,type=env,target=ACTUAL_OPENID_CLIENT_ID
 
 Volume=budget-data.volume:/data

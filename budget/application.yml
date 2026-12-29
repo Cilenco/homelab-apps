@@ -22,6 +22,7 @@ repository: https://github.com/actualbudget/actual
 
 auth:
   mode: oidc
+  client_id: budget
   scopes: [openid, groups, profile, email]
   pkce: required
   redirect_uris:
