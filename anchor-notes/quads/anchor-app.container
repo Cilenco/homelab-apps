@@ -8,9 +8,9 @@ After=anchor-db.service
 Image=ghcr.io/zhfahim/anchor:latest
 
 ContainerName=anchor-app
-Pod=anchor.pod
+#Pod=anchor.pod
 
-User=1000:1000
+#User=1000:1000
 #NoNewPrivileges=true
 #DropCapability=all
 #ReadOnly=true
@@ -19,11 +19,6 @@ Environment=APP_URL=https://anchor.${DOMAIN}
 
 Environment=USER_SIGNUP=disabled
 Environment=DISABLE_INTERNAL_AUTH=true
-
-Environment=PG_HOST=localhost
-Environment=PG_DATABASE=anchor
-Environment=PG_USER=postgres
-Environment=PG_PORT=5432
 
 Secret=ANCHOR_DB_PASSWORD,type=env,target=POSTGRES_PASSWORD
 
