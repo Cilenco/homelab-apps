@@ -20,3 +20,6 @@ screenshots:
   - https://raw.githubusercontent.com/getumbrel/umbrel-apps-gallery/refs/heads/master/adguard-home/4.webp
 
 repository: https://github.com/AdguardTeam/AdGuardHome
+
+auth:
+  mode: forward
